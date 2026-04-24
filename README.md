@@ -1,5 +1,5 @@
 # Azerbaijan-Demographic-Analysis-1935-2025-
-Projenin məqsədi Azərbaycanın demoqrafik göstəricilərini təhlil etmək və son illərdə əhali təbii artımını,ölümləri,cins və yaş bölgüsü üzrə fərqləri vizuallaşdırmaqdır.Hesabat üçün mənbə:Dövlət Statistika Komitəsi.Təhlil dövrü:1935 –2025.Məlumatlar Power BI vasitəsilə vizuallaşdırılmışdır.Təhlillər region, cinsiyyət,yaş qrupları üzrə aparılmışdır.
+Layihənin məqsədi Azərbaycanın demoqrafik göstəricilərini təhlil etmək və son illərdə əhali təbii artımını,ölümləri,cins və yaş bölgüsü üzrə fərqləri vizuallaşdırmaqdır.Hesabat üçün mənbə:Dövlət Statistika Komitəsi.Təhlil dövrü:1935 –2025.Məlumatlar Power BI vasitəsilə vizuallaşdırılmışdır.Təhlillər region, cinsiyyət,yaş qrupları üzrə aparılmışdır.
 Detailed analysis is available in the full report:
 <img width="1300" height="725" alt="page_1" src="https://github.com/user-attachments/assets/61dc1952-5440-4490-b0a0-77cafe67f684" />
 <img width="1293" height="722" alt="page_4" src="https://github.com/user-attachments/assets/b4a4cccf-b1e6-4fa7-9929-cd4671a6f3a8" />
